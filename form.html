@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1>Complex Registration Form</h1>
+
+<form>
+ <fieldset>
+  <legend>Personal Information:</legend>
+  <label for="fname">First name:</label>
+  <input type="text" id="fname" name="fname"><br><br>
+  <label for="lname">Last name:</label>
+  <input type="text" id="lname" name="lname"><br><br>
+  <label for="Gender">Gender</label>
+  <input type="radio" name="Gender"
+  value="male"> male
+  <input type="radio" name="Gender"
+  value="female"> female
+  <input type="radio" name="Gender"
+  value="other"> other<br></br>
+  <label for="Date of birth">Date of birth:</label>
+  <input type="date" id="Date of birth" name="Date of birth"><br><br>
+  <label for="Nationality">Nationality</label>
+  <select id=" Nationality" name=" Nationality"required>
+    <option value="">--Select--</option>
+    <option value="Indian">Indian</option>
+    <option value="other">other</option>
+  </select>
+ </fieldset>
+ <fieldset>
+    <legend>Contact Information</legend>
+    <label for="Email">Email:</label>
+    <input type="text" id="email" placeholder="example@gmail.com"><br></br>
+    <label for="Phone no">Phone number:</label>
+    <input type="text" id="phone no" placeholder="10 digit number"><br></br>
+    <label for="Address">Adress:</label>
+    <input  type="text" id="Address" name="Address"><br></br>
+    <label for="City">City:</label>
+    <input  type="text" id="City" name="City"><br></br>
+    <label for="Zip code">Zip code:</label>
+    <input  type="text" id="Zip code" placeholder="5 digit zip"><br></br>
+
+ </fieldset>
+ <fieldset>
+    <legend>Education</legend>
+     <label for="Highest Education Level"> Highest Education Level:</label>
+     <select id="Highest Education Level" name="Highest Education Level" required>
+        <option value="">--Select--</option>
+    <option value="High school">High school</option>
+    <option value="intermediate">intermediate</option>
+    <option value="Graduate">Graduate</option>
+    <option value="other">other</option>
+    </select><br></br>
+    <label for="Skills"> Skills:</label>
+     <select id="Skills" name="Skills" required>
+        <option value="">--Select--</option>
+    <option value="Frontend">Frontend</option>
+    <option value="Backend">Backend</option>
+    <option value="Full stack">Full stack</option>
+    <option value="other">other</option>
+</select><br></br>
+ </fieldset><br></br>
+<input type="Submit" value="submit">
+</form>
+
+
+</body>
+</html>
